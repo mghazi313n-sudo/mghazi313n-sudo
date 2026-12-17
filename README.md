@@ -1,16 +1,44 @@
-## Hi there 👋
+ Hi, I'm Nazakat Ali 
 
-<!--
-**mghazi313n-sudo/mghazi313n-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Aspiring Machine Learning Engineer
 
-Here are some ideas to get you started:
+I'm passionate about Artificial Intelligence, Machine Learning, and Data Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently learning and building projects in Machine Learning using Python.
+
+ Skills & Technologies
+
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Machine Learning
+- Data Analysis
+- Google Colab
+
+Featured Projects
+
+1. Telco Customer Churn Prediction**
+
+A Machine Learning project focused on predicting customer churn using Python and Random Forest.
+
+[View Project](https://github.com/mghazi313n-sudo/Nazakat-Telco-Churn-ML)
+
+ Current Goals
+
+- Improving Machine Learning skills
+- Building real-world ML projects
+- Learning Deep Learning
+- Becoming a Machine Learning Engineer
+
+🤝 Connect With Me
+
+[GitHub](https://github.com/mghazi313n-sudo) 
+
+[LinkedIn](https://www.linkedin.com/in/nazakat-ali-1782203bb/)
+
+---
+
+⭐ Always learning, always building!
